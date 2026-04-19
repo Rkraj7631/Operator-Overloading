@@ -17,7 +17,7 @@ t.convert_foren()
 t.show()
 '''
 
-
+'''
 # Create a class with __str__() method.
 
 class Student:
@@ -47,9 +47,26 @@ s.get_sub()
 print(s)
 print("Total subjent : ",len(s))
 print(s.subject)
+'''
 
+class Book:
+    def __init__(self,novel,page):
+        self.novel=novel
+        self.page=page
 
+    def __add__(self,other):
+        total=self.page+other.page
+        return Book("all Book",total)
 
+    def __str__(self):
+        return str(self.page)
+
+b1=Book("indian",300)
+b2=Book("ramayan",500)
+b3=Book("mahabharat",300)
+b4=Book("ved",500)
+
+print(b1+b2+b3+b4)
 
 
 
